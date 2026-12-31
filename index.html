@@ -3,179 +3,479 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Crazy Creations — Discord Bots</title>
-<meta name="description" content="Crazy Creations builds Discord bots: Sonora.fm music bot, Omnibot all-in-one bot, and Fight Night Bot. Premium subscriptions for communities.">
-<meta name="theme-color" content="#0b0d12">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Kreova Labs LLC — Premium Discord Bots</title>
+<meta name="description" content="Kreova Labs LLC builds premium Discord bots: Lyrith music bot, Nyxalis all-in-one bot, Fight Night Bot, and custom Discord bots built to order. Secure Stripe billing, full dashboards, and real support.">
+<meta name="theme-color" content="#07080d">
+<link rel="canonical" href="https://kreova.surge.sh/">
+<meta property="og:site_name" content="Kreova Labs LLC">
+<meta property="og:title" content="Kreova Labs LLC — Premium Discord Bots">
+<meta property="og:description" content="Music, moderation, economy, tickets and community tools — plus custom Discord bots built to order.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kreova.surge.sh/">
+<meta property="og:image" content="https://kreova.surge.sh/assets/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kreova Labs LLC — Premium Discord Bots">
+<meta name="twitter:description" content="Premium Discord bots for music, moderation, economy, tickets and community tools — or have a custom bot built for your server.">
+<meta name="twitter:image" content="https://kreova.surge.sh/assets/banner.png">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Kreova Labs LLC","url":"https://kreova.surge.sh/","logo":"https://kreova.surge.sh/assets/icon.png","sameAs":["https://discord.gg/Re5gjmd3pC"],"description":"Kreova Labs LLC builds premium Discord bots: Lyrith, Nyxalis, Fight Night Bot, and custom bots built to order."}
+</script>
 </head>
 <body>
+<div class="page-bg" aria-hidden="true">
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+  <div class="grid-fade"></div>
+</div>
+
 <header class="site-header">
-  <a class="brand" href="#top">
-    <img src="assets/icon.png" alt="Crazy Creations">
-    <span><strong>Crazy Creations</strong><small>Discord bots &amp; tools</small></span>
+  <a class="brand" href="#top" aria-label="Kreova Labs LLC home">
+    <img src="assets/icon.png" alt="Kreova Labs LLC">
+    <span><strong>Kreova</strong><small>Labs LLC</small></span>
   </a>
-  <nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="siteNav">
     <a href="#bots">Bots</a>
+    <a href="#custom">Custom Bots</a>
+    <a href="#showcase">Dashboard</a>
+    <a href="#why">Why Kreova</a>
     <a href="#pricing">Pricing</a>
-    <a href="#support">Support</a>
-    <a class="btn small" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener">Join Discord</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-small btn-primary" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener noreferrer">Join Discord</a>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">Built by Crazy Creations</span>
-      <h1>Discord bots that make your server feel alive.</h1>
-      <p>Music, moderation, economy, giveaways, tickets and community tools — all in one place. Start free, upgrade when your server needs more.</p>
+    <div class="hero-copy reveal">
+      <span class="eyebrow"><span class="dot"></span> Kreova Labs LLC • Premium Discord bots</span>
+      <h1>Bots that make your server feel <span class="gradient-text">alive.</span></h1>
+      <p class="hero-lead">Music, moderation, economy, tickets and community tools — engineered for servers that want more. Start free, upgrade when you’re ready — or ask us to build a custom bot just for you.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#bots">Explore the bots</a>
-        <a class="btn" href="#pricing">See pricing</a>
+        <a class="btn btn-primary btn-large" href="#bots">Explore the bots <span class="arrow">→</span></a>
+        <a class="btn btn-ghost btn-large" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener noreferrer">Join the Discord</a>
       </div>
-      <div class="hero-stats">
-        <div><b>3</b><span>Bots available</span></div>
-        <div><b>2</b><span>Premium subscriptions</span></div>
-        <div><b>1</b><span>Free forever bot</span></div>
+      <div class="trust-row">
+        <div class="trust-item"><b>4</b><span>Bots built</span></div>
+        <div class="trust-item"><b>250</b><span>Custom emojis</span></div>
+        <div class="trust-item"><b>48</b><span>Soundboard sounds</span></div>
+        <div class="trust-item"><b>Stripe</b><span>Secure billing</span></div>
       </div>
     </div>
-    <div class="hero-art">
-      <img src="assets/banner.png" alt="Crazy Creations banner">
+
+    <div class="hero-visual reveal delay-1">
+      <div class="hero-stage">
+        <div class="stage-glow"></div>
+        <div class="dash-card">
+          <div class="dash-top">
+            <div class="dash-dots"><span></span><span></span><span></span></div>
+            <span class="dash-title">Lyrith Dashboard</span>
+            <span class="live-pill"><span class="live-dot"></span> Live</span>
+          </div>
+          <div class="dash-body">
+            <div class="now-playing">
+              <img src="assets/lyrith.gif" alt="">
+              <div>
+                <small>Now playing</small>
+                <strong>Midnight City</strong>
+                <span>M83 • Hurry Up, We’re Dreaming</span>
+              </div>
+              <div class="eq"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="progress"><span></span></div>
+            <div class="times"><span>1:42</span><span>4:03</span></div>
+            <div class="queue">
+              <div class="queue-row"><span>01</span><div><b>Instant Crush</b><small>Daft Punk</small></div><em>5:37</em></div>
+              <div class="queue-row"><span>02</span><div><b>Nightcall</b><small>Kavinsky</small></div><em>4:18</em></div>
+              <div class="queue-row"><span>03</span><div><b>Resonance</b><small>HOME</small></div><em>3:32</em></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-a"><img src="assets/nyxalis.png" alt=""><div><b>Nyxalis</b><small>All-in-one • Online</small></div></div>
+        <div class="float-card float-b"><img src="assets/fightnight.gif" alt=""><div><b>Fight Night Bot</b><small>Free • Ready</small></div></div>
+        <div class="float-badge badge-a"><span>★</span> Premium+ enabled</div>
+        <div class="float-badge badge-b"><span>●</span> 99.9% uptime</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee reveal" aria-label="Features">
+    <div class="marquee-track">
+      <span>24/7 Radio</span><span>Smart DJ</span><span>Automod</span><span>Economy</span><span>Tickets</span><span>Giveaways</span><span>Temp Voice</span><span>250 Emojis</span><span>60 Stickers</span><span>48 Sounds</span><span>Stripe Billing</span><span>Custom Bots</span>
+      <span>24/7 Radio</span><span>Smart DJ</span><span>Automod</span><span>Economy</span><span>Tickets</span><span>Giveaways</span><span>Temp Voice</span><span>250 Emojis</span><span>60 Stickers</span><span>48 Sounds</span><span>Stripe Billing</span><span>Custom Bots</span>
     </div>
   </section>
 
   <section id="bots" class="section">
-    <div class="section-head">
+    <div class="section-head reveal">
       <span class="eyebrow">Our bots</span>
       <h2>Pick the bot your server needs.</h2>
-      <p>Every bot is built and maintained by Crazy Creations. Invite one or all three.</p>
+      <p>Every bot is built and maintained by Kreova Labs LLC. Invite one or all three — or ask us to build a custom bot for your server.</p>
     </div>
+
     <div class="bot-grid">
-      <article class="bot-card featured">
+      <article class="bot-card featured reveal">
+        <div class="bot-glow"></div>
         <div class="bot-top">
-          <img class="bot-avatar" src="https://cdn.discordapp.com/avatars/1587149704423014422/a_ba3b1ff61cbb08232aa1f8f6ecde8e77.gif?size=128" alt="Sonora.fm">
-          <div><h3>Sonora.fm</h3><span class="tag">Music • Premium</span></div>
+          <img class="bot-avatar" src="assets/lyrith.gif" alt="Lyrith">
+          <div><h3>Lyrith</h3><span class="tag">Music • Premium</span></div>
         </div>
-        <p>High-fidelity Discord music with 17 audio profiles, custom radio, playlists, synced lyrics, SponsorBlock, server branding and a full web dashboard.</p>
-        <ul>
+        <p>High-fidelity Discord music and 24/7 radio with always-on stations, Smart DJ, custom server radio, listening parties, artist submissions and a full web dashboard.</p>
+        <ul class="check-list">
           <li>Spotify, Apple Music, YouTube, SoundCloud and more</li>
-          <li>24/7 mode, crossfade, 10-band EQ, podcasts and RSS</li>
+          <li>Lo-fi, trap, drill, synthwave and study stations that rejoin after restarts</li>
+          <li>Smart DJ, voice intros, sponsor spots, beat battles and song wars</li>
           <li>Premium and Premium+ plans per server</li>
         </ul>
         <div class="bot-actions">
-          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1587149704423014422&permissions=2218126400&scope=bot+applications.commands" target="_blank" rel="noopener">Add Sonora.fm</a>
-          <a class="btn" href="#pricing">Pricing</a>
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1587149704423014422&permissions=2218126400&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Lyrith</a>
+          <a class="btn btn-ghost" href="https://sonora-fm-production.up.railway.app" target="_blank" rel="noopener noreferrer">Dashboard</a>
+          <a class="btn btn-ghost" href="#pricing">Pricing</a>
         </div>
       </article>
 
-      <article class="bot-card">
+      <article class="bot-card reveal delay-1">
         <div class="bot-top">
-          <img class="bot-avatar" src="https://cdn.discordapp.com/avatars/1502437601301368923/8f6f383bae6085efdd05cb0873d94d91.png?size=128" alt="Omnibot">
-          <div><h3>Omnibot</h3><span class="tag">All-in-one • Premium</span></div>
+          <img class="bot-avatar" src="assets/nyxalis.png" alt="Nyxalis">
+          <div><h3>Nyxalis</h3><span class="tag">All-in-one • Premium</span></div>
         </div>
         <p>The all-in-one Discord bot: moderation, automod, economy, levels, giveaways, tickets, temp voice, counting, patch notes, memes and more.</p>
-        <ul>
+        <ul class="check-list">
           <li>Replaces several separate bots in one dashboard</li>
           <li>Premium and Premium+ tiers with higher limits</li>
           <li>Moderation, economy, tickets, alerts and community tools</li>
         </ul>
         <div class="bot-actions">
-          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1502437601301368923&permissions=8&scope=bot+applications.commands" target="_blank" rel="noopener">Add Omnibot</a>
-          <a class="btn" href="#pricing">Pricing</a>
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1502437601301368923&permissions=8&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Nyxalis</a>
+          <a class="btn btn-ghost" href="https://omnibot-production-71c4e1f9.up.railway.app" target="_blank" rel="noopener noreferrer">Dashboard</a>
+          <a class="btn btn-ghost" href="#pricing">Pricing</a>
         </div>
       </article>
 
-      <article class="bot-card">
+      <article class="bot-card reveal delay-2">
         <div class="bot-top">
-          <img class="bot-avatar" src="https://cdn.discordapp.com/avatars/1544113899396145202/a_31a8da6d499975fdd8500aa5e34f9350.gif?size=128" alt="Fight Night Bot">
-          <div><h3>Fight Night Bot</h3><span class="tag free">Free</span></div>
+          <img class="bot-avatar" src="assets/fightnight.gif" alt="Fight Night Bot">
+          <div><h3>Fight Night Bot</h3><span class="tag tag-free">Free</span></div>
         </div>
         <p>A free beef and dispute ticket system for friend groups. Both sides open a ticket, staff settle it, and everyone moves on.</p>
-        <ul>
+        <ul class="check-list">
           <li>Free forever — no subscription required</li>
           <li>Simple dispute tickets for communities</li>
           <li>Great for gaming groups and friend servers</li>
         </ul>
         <div class="bot-actions">
-          <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1544113899396145202&permissions=268561426&scope=bot+applications.commands" target="_blank" rel="noopener">Add Fight Night Bot</a>
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1544113899396145202&permissions=268561426&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Fight Night Bot</a>
         </div>
       </article>
     </div>
   </section>
 
-  <section id="pricing" class="section alt">
-    <div class="section-head">
+  <section id="custom" class="section section-alt">
+    <div class="section-head reveal">
+      <span class="eyebrow">Custom builds</span>
+      <h2>Want a bot that does exactly what your server needs?</h2>
+      <p>Tell us what you want your bot to do and we’ll build it for your server — private, branded, and maintained by Kreova Labs LLC.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card reveal"><div class="feature-icon">🧩</div><h3>1. Tell us your idea</h3><p>Join the Discord and describe what you want: moderation, automod, verification, invite tracking, ticket panels, economy, alerts, custom workflows — anything goes.</p></div>
+      <div class="feature-card reveal delay-1"><div class="feature-icon">🛠️</div><h3>2. We scope &amp; build it</h3><p>We design the commands, panels and dashboard your server needs, with your name and branding, and keep you updated while it’s built.</p></div>
+      <div class="feature-card reveal delay-2"><div class="feature-icon">🚀</div><h3>3. Launch &amp; support</h3><p>Invite your private bot, get help from the people who built it, and request changes whenever your community grows.</p></div>
+    </div>
+
+    <div class="custom-example reveal">
+      <div class="custom-example-copy">
+        <span class="eyebrow">Built for us — yours can be next</span>
+        <h3>Exodus Hub — our private custom bot</h3>
+        <p>Exodus Hub started as a private build for our own crew: moderation, automod, custom auto-responses, invite tracking, verification and full ticket panels, all in one clean bot. It’s not public yet — but it’s proof of what we can build for you.</p>
+        <ul class="check-list">
+          <li>Moderation, anti-raid and automod filters</li>
+          <li>Verification, alt detection, invite tracking and auto-responses</li>
+          <li>Ticket panels, applications, giveaways and custom workflows</li>
+          <li>Private, branded and built around your rules</li>
+        </ul>
+        <div class="bot-actions">
+          <a class="btn btn-primary" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener noreferrer">Ask us for a custom bot</a>
+          <a class="btn btn-ghost" href="#support">How it works</a>
+        </div>
+      </div>
+      <div class="custom-example-visual" aria-hidden="true">
+        <div class="mini-window">
+          <div class="mini-top"><span>Exodus Hub • Private build</span><span class="live-pill"><span class="live-dot"></span> Online</span></div>
+          <div class="mini-body">
+            <div class="mini-grid four"><div><small>Automod</small><b>Active</b></div><div><small>Tickets</small><b>Open</b></div><div><small>Verification</small><b>On</b></div><div><small>Invites</small><b>Tracked</b></div></div>
+            <div class="mini-list">
+              <div><span>🛡️</span><div><b>Automod</b><small>Spam, invites, links, bad words</small></div><em>On</em></div>
+              <div><span>🎫</span><div><b>Ticket panel</b><small>Support • Billing • Reports</small></div><em>Ready</em></div>
+              <div><span>✅</span><div><b>Verification</b><small>Button + alt checks</small></div><em>Live</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="showcase" class="section section-alt">
+    <div class="section-head reveal">
+      <span class="eyebrow">One dashboard. Every bot.</span>
+      <h2>Control everything from one clean place.</h2>
+      <p>Music, moderation, tickets, economy, alerts and server branding — all in fast, modern dashboards built for real communities.</p>
+    </div>
+
+    <div class="showcase reveal">
+      <div class="showcase-tabs" role="tablist" aria-label="Bot dashboard previews">
+        <button class="tab active" data-tab="lyrith" role="tab" aria-selected="true">Lyrith</button>
+        <button class="tab" data-tab="nyxalis" role="tab" aria-selected="false">Nyxalis</button>
+        <button class="tab" data-tab="fight" role="tab" aria-selected="false">Fight Night</button>
+      </div>
+
+      <div class="showcase-panels">
+        <div class="showcase-panel active" data-panel="lyrith">
+          <div class="panel-visual">
+            <div class="mini-window">
+              <div class="mini-top"><span>Lyrith • Music</span><span class="live-pill"><span class="live-dot"></span> Playing</span></div>
+              <div class="mini-body">
+                <div class="mini-now"><img src="assets/lyrith.gif" alt=""><div><b>Midnight City</b><small>M83 • Hurry Up, We’re Dreaming</small></div></div>
+                <div class="progress"><span></span></div>
+                <div class="mini-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="mini-grid"><div><small>Volume</small><b>100%</b></div><div><small>Profile</small><b>Studio</b></div><div><small>Queue</small><b>24 tracks</b></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-copy">
+            <h3>Lyrith — music that feels local.</h3>
+            <p>Studio-grade audio, 17 profiles, always-on radio, Smart DJ, listening parties and a full web player.</p>
+            <ul class="check-list">
+              <li>48 kHz stereo Opus and loudness normalization</li>
+              <li>Spotify, Apple Music, YouTube, SoundCloud, radio and local files</li>
+              <li>Custom server radio, intros and sponsor spots</li>
+            </ul>
+            <div class="bot-actions">
+              <a class="btn btn-primary" href="https://sonora-fm-production.up.railway.app" target="_blank" rel="noopener noreferrer">Open Lyrith Dashboard</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-panel" data-panel="nyxalis">
+          <div class="panel-visual">
+            <div class="mini-window">
+              <div class="mini-top"><span>Nyxalis • All-in-one</span><span class="live-pill"><span class="live-dot"></span> Online</span></div>
+              <div class="mini-body">
+                <div class="mini-grid four"><div><small>Members</small><b>1,284</b></div><div><small>Cases</small><b>42</b></div><div><small>Levels</small><b>On</b></div><div><small>Automod</small><b>8 rules</b></div></div>
+                <div class="mini-list"><div><span>🛡️</span><div><b>Automod</b><small>Spam, invites, caps, mentions, zalgo</small></div><em>Active</em></div><div><span>💰</span><div><b>Economy</b><small>Wallet, shop, casino, quests</small></div><em>Active</em></div><div><span>🎫</span><div><b>Tickets</b><small>Support panels and transcripts</small></div><em>Active</em></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-copy">
+            <h3>Nyxalis — one bot instead of seven.</h3>
+            <p>Moderation, economy, levels, giveaways, tickets, temp voice, counting, suggestions, starboard, server stats and more.</p>
+            <ul class="check-list">
+              <li>Automod, raid protection and Staff Watch built in</li>
+              <li>Economy, leveling, quests, pets and casino</li>
+              <li>Ticket panels, applications, alerts and patch notes</li>
+            </ul>
+            <div class="bot-actions">
+              <a class="btn btn-primary" href="https://omnibot-production-71c4e1f9.up.railway.app" target="_blank" rel="noopener noreferrer">Open Nyxalis Dashboard</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-panel" data-panel="fight">
+          <div class="panel-visual">
+            <div class="mini-window">
+              <div class="mini-top"><span>Fight Night • Beef Tickets</span><span class="live-pill"><span class="live-dot"></span> Ready</span></div>
+              <div class="mini-body">
+                <div class="mini-list"><div><span>🥊</span><div><b>New beef ticket</b><small>Pick who you’re beefing with</small></div><em>Open</em></div><div><span>⚖️</span><div><b>Staff decision</b><small>Both good • Kick both • Kick one</small></div><em>Final</em></div><div><span>🗄️</span><div><b>Archived proof</b><small>Transcripts and audit log</small></div><em>Saved</em></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="panel-copy">
+            <h3>Fight Night Bot — settle it cleanly.</h3>
+            <p>A free dispute ticket system for friend groups and gaming communities. Both sides open a ticket, staff decide, and everyone moves on.</p>
+            <ul class="check-list">
+              <li>Free forever — no card required</li>
+              <li>Automatic strike roles and archived proof</li>
+              <li>Both sides lose server access until staff settle it</li>
+            </ul>
+            <div class="bot-actions">
+              <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1544113899396145202&permissions=268561426&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Fight Night Bot</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="section">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Kreova Labs</span>
+      <h2>Built like a product, not a side project.</h2>
+      <p>Fast dashboards, secure billing, real support and bots that keep getting better.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card reveal"><div class="feature-icon">⚡</div><h3>Fast, modern dashboards</h3><p>Manage music, moderation, tickets and settings from one clean web dashboard.</p></div>
+      <div class="feature-card reveal delay-1"><div class="feature-icon">🔒</div><h3>Stripe-secured billing</h3><p>Subscriptions are handled by Stripe. Cards never touch our servers.</p></div>
+      <div class="feature-card reveal delay-2"><div class="feature-icon">🛡️</div><h3>Security first</h3><p>Signed webhooks, OAuth state checks, CSRF protection and hardened sessions.</p></div>
+      <div class="feature-card reveal"><div class="feature-icon">💬</div><h3>Support that answers</h3><p>Join the Discord, open a ticket and get help from the people who built the bots.</p></div>
+      <div class="feature-card reveal delay-1"><div class="feature-icon">🎛️</div><h3>Deep customization</h3><p>Audio profiles, custom radio, server branding, themes and per-server settings.</p></div>
+      <div class="feature-card reveal delay-2"><div class="feature-icon">🚀</div><h3>Always improving</h3><p>New features, fixes and bots ship regularly. Free plans get better too.</p></div>
+    </div>
+  </section>
+
+  <section id="details" class="section section-alt">
+    <div class="section-head reveal">
+      <span class="eyebrow">Premium details</span>
+      <h2>Everything polished, down to the last slot.</h2>
+      <p>Our community server is built to feel premium from the first click — and our bots get the same treatment.</p>
+    </div>
+    <div class="detail-grid">
+      <div class="detail-card reveal"><b>250</b><span>Custom emojis</span><small>Animated + static</small></div>
+      <div class="detail-card reveal delay-1"><b>60</b><span>Custom stickers</span><small>Funny + animated</small></div>
+      <div class="detail-card reveal delay-2"><b>48</b><span>Soundboard sounds</span><small>All slots filled</small></div>
+      <div class="detail-card reveal"><b>28</b><span>Role icons</span><small>Custom + gradient</small></div>
+      <div class="detail-card reveal delay-1"><b>24/7</b><span>Radio + uptime</span><small>Self-healing playback</small></div>
+      <div class="detail-card reveal delay-2"><b>8</b><span>Automod rules</span><small>Raid + Staff Watch</small></div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="section-head reveal">
       <span class="eyebrow">Pricing</span>
-      <h2>Simple per-server subscriptions.</h2>
-      <p>Free plans are free forever. Premium plans are billed securely through Stripe and can be canceled any time.</p>
+      <h2>Simple pricing. No surprises.</h2>
+      <p>Free plans are free forever. Premium is per server, billed securely through Stripe, and can be canceled any time.</p>
     </div>
 
     <div class="pricing-grid">
-      <div class="price-card">
-        <div class="price-head"><h3>Sonora.fm</h3><span class="tag">Music</span></div>
+      <div class="price-card reveal">
+        <div class="price-head"><h3>Lyrith</h3><span class="tag">Music</span></div>
         <div class="price-row"><span>Free</span><b>$0</b></div>
-        <div class="price-row"><span>Premium Weekly</span><b>$1.49 / week</b></div>
-        <div class="price-row"><span>Premium Monthly</span><b>$4.99 / month</b></div>
-        <div class="price-row"><span>Premium Yearly</span><b>$39.99 / year</b></div>
-        <div class="price-row"><span>Premium+ Weekly</span><b>$2.99 / week</b></div>
-        <div class="price-row"><span>Premium+ Monthly</span><b>$9.99 / month</b></div>
-        <div class="price-row"><span>Premium+ Yearly</span><b>$79.99 / year</b></div>
-        <a class="btn primary full" href="https://discord.com/oauth2/authorize?client_id=1587149704423014422&permissions=2218126400&scope=bot+applications.commands" target="_blank" rel="noopener">Add Sonora.fm</a>
+        <div class="price-row"><span>Premium Weekly</span><b>$1.49 <small>/ week</small></b></div>
+        <div class="price-row highlight"><span>Premium Monthly</span><b>$4.99 <small>/ month</small></b></div>
+        <div class="price-row"><span>Premium Yearly</span><b>$39.99 <small>/ year</small></b></div>
+        <div class="price-row"><span>Premium+ Weekly</span><b>$2.99 <small>/ week</small></b></div>
+        <div class="price-row"><span>Premium+ Monthly</span><b>$9.99 <small>/ month</small></b></div>
+        <div class="price-row"><span>Premium+ Yearly</span><b>$79.99 <small>/ year</small></b></div>
+        <p class="price-note">Premium unlocks a 500-track queue, up to 384 kbps audio, all 12 stations, 24/7 mode, Smart DJ, custom server radio, listening parties and artist submissions.</p>
+        <a class="btn btn-primary full" href="https://discord.com/oauth2/authorize?client_id=1587149704423014422&permissions=2218126400&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Lyrith</a>
       </div>
 
-      <div class="price-card">
-        <div class="price-head"><h3>Omnibot</h3><span class="tag">All-in-one</span></div>
+      <div class="price-card popular reveal delay-1">
+        <span class="popular-badge">Most popular</span>
+        <div class="price-head"><h3>Nyxalis</h3><span class="tag">All-in-one</span></div>
         <div class="price-row"><span>Free</span><b>$0</b></div>
-        <div class="price-row"><span>Premium Weekly</span><b>$1.99 / week</b></div>
-        <div class="price-row"><span>Premium Monthly</span><b>$4.99 / month</b></div>
-        <div class="price-row"><span>Premium Yearly</span><b>$39.99 / year</b></div>
-        <div class="price-row"><span>Premium+ Weekly</span><b>$3.49 / week</b></div>
-        <div class="price-row"><span>Premium+ Monthly</span><b>$9.99 / month</b></div>
-        <div class="price-row"><span>Premium+ Yearly</span><b>$79.99 / year</b></div>
-        <a class="btn primary full" href="https://discord.com/oauth2/authorize?client_id=1502437601301368923&permissions=8&scope=bot+applications.commands" target="_blank" rel="noopener">Add Omnibot</a>
+        <div class="price-row highlight"><span>Premium Monthly</span><b>$4.99 <small>/ month</small></b></div>
+        <div class="price-row"><span>Premium Yearly</span><b>$39.99 <small>/ year</small></b></div>
+        <div class="price-row"><span>Premium+ Monthly</span><b>$9.99 <small>/ month</small></b></div>
+        <div class="price-row"><span>Premium+ Yearly</span><b>$79.99 <small>/ year</small></b></div>
+        <p class="price-note">Yearly plans save about 33% compared to monthly.</p>
+        <a class="btn btn-primary full" href="https://discord.com/oauth2/authorize?client_id=1502437601301368923&permissions=8&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Nyxalis</a>
       </div>
 
-      <div class="price-card">
-        <div class="price-head"><h3>Fight Night Bot</h3><span class="tag free">Free</span></div>
-        <div class="price-row"><span>All features</span><b>$0 forever</b></div>
-        <p class="muted">A free dispute ticket bot for friend groups and gaming communities.</p>
-        <a class="btn primary full" href="https://discord.com/oauth2/authorize?client_id=1544113899396145202&permissions=268561426&scope=bot+applications.commands" target="_blank" rel="noopener">Add Fight Night Bot</a>
+      <div class="price-card reveal delay-2">
+        <div class="price-head"><h3>Fight Night Bot</h3><span class="tag tag-free">Free</span></div>
+        <div class="price-row"><span>All features</span><b>$0 <small>forever</small></b></div>
+        <p class="price-note">A free dispute ticket bot for friend groups and gaming communities. No subscription, no card required.</p>
+        <a class="btn btn-primary full" href="https://discord.com/oauth2/authorize?client_id=1544113899396145202&permissions=268561426&scope=bot+applications.commands" target="_blank" rel="noopener noreferrer">Add Fight Night Bot</a>
       </div>
     </div>
-    <p class="fine-print">Payments are processed by Stripe. Prices are in USD. Subscriptions renew automatically until canceled. Premium is per server.</p>
+    <p class="fine-print reveal">Payments are processed by Stripe. Prices are in USD. Subscriptions renew automatically until canceled. Premium is per server.</p>
   </section>
 
-  <section id="support" class="section">
-    <div class="support-card">
-      <div>
-        <span class="eyebrow">Support</span>
-        <h2>Need help or want to hang out?</h2>
-        <p>Join the Crazy Creations Discord for support, updates, bot testing and community events.</p>
+  <section id="support" class="section section-alt">
+    <div class="support-card reveal">
+      <div class="support-copy">
+        <span class="eyebrow">Support &amp; Applications</span>
+        <h2>Need support for a bot? Join the Discord and apply.</h2>
+        <p>Support is available for <strong>Lyrith</strong>, <strong>Nyxalis</strong>, <strong>Fight Night Bot</strong>, and any <strong>custom bot</strong> we build for you. Join the Kreova Discord, open a support ticket, and tell us which bot and server you need help with — or describe the custom bot you want and we’ll take it from there.</p>
+        <ol class="support-steps">
+          <li>Join the Kreova Discord.</li>
+          <li>Go to the support / ticket channel and tell us what you need.</li>
+          <li>For a custom bot: describe what it should do, who it’s for and any commands or panels you want.</li>
+        </ol>
       </div>
       <div class="support-actions">
-        <a class="btn primary" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener">Join the Discord</a>
-        <a class="btn" href="mailto:exocookie0@gmail.com">Email support</a>
+        <a class="btn btn-primary btn-large" href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener noreferrer">Join &amp; Apply for Support</a>
       </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section faq-section">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered.</h2>
+    </div>
+    <div class="faq-grid">
+      <details class="faq-item reveal"><summary>Is there a free plan?</summary><p>Yes. Lyrith, Nyxalis, and Fight Night Bot all have free plans. Fight Night Bot is free forever.</p></details>
+      <details class="faq-item reveal delay-1"><summary>How do I upgrade to Premium?</summary><p>Open the bot dashboard, choose a plan, and pay securely through Stripe. Premium activates automatically after purchase.</p></details>
+      <details class="faq-item reveal delay-2"><summary>How do I cancel?</summary><p>Use the Manage Billing button in the dashboard to open the Stripe customer portal. You can cancel at any time.</p></details>
+      <details class="faq-item reveal"><summary>Can you build a custom bot for my server?</summary><p>Yes! Join the Kreova Discord, open a ticket and tell us what you want your bot to do — moderation, automod, verification, tickets, invite tracking, economy, alerts or anything custom. We’ll scope it and build a private bot around your server. Exodus Hub is an example of a private bot we built for our own community.</p></details>
+      <details class="faq-item reveal delay-1"><summary>Where do I get support?</summary><p>Join the Kreova Discord and open a support ticket. Mention the bot and server you need help with.</p></details>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="footer-inner">
-    <div class="brand small-brand">
-      <img src="assets/icon.png" alt="">
-      <span><strong>Crazy Creations</strong><small>Discord bots &amp; tools</small></span>
+    <div class="footer-brand">
+      <div class="brand small-brand">
+        <img src="assets/icon.png" alt="">
+        <span><strong>Kreova</strong><small>Labs LLC</small></span>
+      </div>
+      <p>Premium Discord bots — and custom builds — built for real communities.</p>
     </div>
     <div class="footer-links">
       <a href="#bots">Bots</a>
+      <a href="#custom">Custom Bots</a>
+      <a href="#showcase">Dashboard</a>
       <a href="#pricing">Pricing</a>
       <a href="terms.html">Terms</a>
       <a href="privacy.html">Privacy</a>
-      <a href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener">Discord</a>
+      <a href="https://discord.gg/Re5gjmd3pC" target="_blank" rel="noopener noreferrer">Support &amp; Apply</a>
     </div>
-    <p>© <span id="year"></span> Crazy Creations. All rights reserved.</p>
   </div>
+  <div class="footer-bottom">© <span id="year"></span> Kreova Labs LLC. All rights reserved.</div>
 </footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const navToggle = document.getElementById('navToggle');
+  const siteNav = document.getElementById('siteNav');
+  navToggle?.addEventListener('click', () => {
+    const open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  siteNav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+    siteNav.classList.remove('open');
+    navToggle?.setAttribute('aria-expanded', 'false');
+  }));
+
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.showcase-panel');
+  tabs.forEach((tab) => tab.addEventListener('click', () => {
+    tabs.forEach((t) => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+    panels.forEach((p) => p.classList.remove('active'));
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    document.querySelector(`.showcase-panel[data-panel="${tab.dataset.tab}"]`)?.classList.add('active');
+  }));
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    }
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+</script>
 </body>
 </html>
