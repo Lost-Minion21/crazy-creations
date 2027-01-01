@@ -1,0 +1,45 @@
+name: Uptime
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check endpoints
+        env:
+          WEBHOOK: ${{ secrets.UPTIME_WEBHOOK_URL }}
+        run: |
+          set -u
+          fail=0
+          check() {
+            name="$1"; url="$2"; expect="$3"
+            code=$(curl -sS -m 20 -o /tmp/body -w '%{http_code}' "$url" || echo 000)
+            ok=0
+            if [ "$code" = "200" ]; then
+              if [ -n "$expect" ]; then
+                if grep -qF "$expect" /tmp/body; then ok=1; fi
+              else
+                ok=1
+              fi
+            fi
+            if [ "$ok" != "1" ]; then
+              echo "::error::$name is unhealthy ($url -> HTTP $code)"
+              if [ -n "${WEBHOOK:-}" ]; then
+                curl -s -m 15 -H 'Content-Type: application/json' \
+                  -d "{\"content\":\"🚨 **$name** health check failed — $url returned HTTP $code\"}" \
+                  "$WEBHOOK" >/dev/null || true
+              fi
+              fail=1
+            fi
+          }
+          check "Kreova website" "https://kreovabots.com/" "Kreova Labs LLC"
+          check "Lyrith" "https://lyrith.kreovabots.com/health" '"ok":true'
+          check "Nyxalis" "https://nyxalis.kreovabots.com/api/status" '"state":"up"'
+          exit $fail
