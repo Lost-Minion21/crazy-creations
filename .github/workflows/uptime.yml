@@ -42,4 +42,5 @@ jobs:
           check "Kreova website" "https://kreovabots.com/" "Kreova Labs LLC"
           check "Lyrith" "https://lyrith.kreovabots.com/health" '"ok":true'
           check "Nyxalis" "https://nyxalis.kreovabots.com/api/status" '"state":"up"'
+          check "Fight Night" "https://fightnight.kreovabots.com/health" '"ok":true'
           exit $fail
